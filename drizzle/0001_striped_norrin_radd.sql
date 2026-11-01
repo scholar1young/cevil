@@ -1,0 +1,1 @@
+ALTER TABLE "projects" ADD COLUMN "budget" numeric(14, 2);

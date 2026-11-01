@@ -1,0 +1,21 @@
+{
+  "name": "Cevil — Local Government Command Platform",
+  "short_name": "Cevil",
+  "description": "Digital governance, public engagement and field operations for local government.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fbf9f4",
+  "theme_color": "#0a3226",
+  "categories": ["government", "productivity", "utilities"],
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Report a problem", "url": "/report-issue" },
+    { "name": "Track a report", "url": "/track-report" },
+    { "name": "Command overview", "url": "/app/dashboard" }
+  ]
+}

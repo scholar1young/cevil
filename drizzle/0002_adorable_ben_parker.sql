@@ -1,0 +1,1 @@
+ALTER TABLE "projects" ADD COLUMN "budget_is_public" boolean DEFAULT false NOT NULL;

@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# Generated deployment and TypeScript files
+.vercel/
+*.tsbuildinfo
+# Vercel deployment
+.vercel/
+
+# TypeScript build cache
+*.tsbuildinfo
